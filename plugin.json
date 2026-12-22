@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "gemini-starlight",
   "displayName": "Gemini Starlight",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Paired Dark & Light Antigravity UI theme inspired by Gemini-tan (哈基米): blue-violet-pink starlight palette, pink/gold heterochromia accents, custom Home art, and animated constellation Chat SVGs.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
