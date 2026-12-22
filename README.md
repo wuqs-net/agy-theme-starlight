@@ -25,9 +25,7 @@ gemini-starlight/
 │   ├── home-dark.webp                  # Dark Home wallpaper (1600×900)
 │   ├── home-light.webp                 # Light Home wallpaper (1600×900)
 │   ├── chat-dark.svg                   # 60 FPS CSS-animated Dark Chat SVG
-│   ├── chat-light.svg                  # 60 FPS CSS-animated Light Chat SVG
-│   ├── chat-column-dark.svg            # Dark reading-column cushion SVG
-│   └── chat-column-light.svg           # Light reading-column cushion SVG
+│   └── chat-light.svg                  # 60 FPS CSS-animated Light Chat SVG
 └── cli-themes/
     ├── gemini-starlight-dark.json      # Antigravity CLI Dark color scheme
     └── gemini-starlight-light.json     # Antigravity CLI Light color scheme
