@@ -1,0 +1,62 @@
+{
+  "id": "gemini-starlight-light",
+  "label": "Gemini Starlight",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F4FB",
+    "foreground": "#1A1838",
+    "primary": "#5848C2",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0B6682",
+    "sidebar": "#ECE9F8EB",
+    "card": "#FCFBFF",
+    "homeGlow": "#7C6AE624",
+    "border": "#6F64B842",
+    "cardBorder": "#8B7ED44F",
+    "sidebarStrong": "#E3DFF5F5",
+    "cardStrong": "#F2EFFB",
+    "borderStrong": "#5B4FA673",
+    "cardBorderStrong": "#6E61BF80",
+    "link": "#B4276B",
+    "success": "#0D7354",
+    "warning": "#945B00",
+    "error": "#C2274B"
+  },
+  "syntax": {
+    "comment": "#605E86",
+    "punctuation": "#4F4D73",
+    "property": "#0B6682",
+    "deleted": "#C2274B",
+    "inserted": "#0D7354",
+    "tag": "#B4276B",
+    "constant": "#945B00",
+    "number": "#A64B17",
+    "string": "#0E7254",
+    "attrName": "#875400",
+    "builtin": "#4845B5",
+    "operator": "#A82A6B",
+    "variable": "#1A1838",
+    "attrValue": "#0E7254",
+    "keyword": "#7330BA",
+    "function": "#2557B8",
+    "className": "#8D5600",
+    "regex": "#9E2A8E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

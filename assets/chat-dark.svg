@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1023"/>
+      <stop offset="50%" stop-color="#0F1123"/>
+      <stop offset="100%" stop-color="#14112B"/>
+    </linearGradient>
+
+    <radialGradient id="nebulaLeft" cx="10%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#7C8CFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0F1123" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaRight" cx="92%" cy="74%" r="30%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#8B5CF6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0F1123" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaTopRight" cx="90%" cy="16%" r="24%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F1123" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="holoStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8AF0FF"/>
+      <stop offset="45%" stop-color="#9BA8FF"/>
+      <stop offset="78%" stop-color="#D494FF"/>
+      <stop offset="100%" stop-color="#FF89C8"/>
+    </linearGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE79E" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#F7CA52" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#C98A2C" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9AD0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#F45B9A" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F45B9A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2B2" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#F7CA52" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F7CA52" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C2FAFF" stop-opacity="0.8"/>
+      <stop offset="48%" stop-color="#67E8F9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="catCrestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8395FF" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#B78BFA" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .float-slow { animation: floatSlow 9s ease-in-out infinite; }
+    .float-med { animation: floatMed 6.8s ease-in-out infinite; }
+    .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
+    .twinkle-b { animation: twinkle 5.6s ease-in-out 1.4s infinite; }
+    .twinkle-c { animation: twinkle 3.8s ease-in-out 2.2s infinite; }
+    .spin-slow { animation: spinSlow 48s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .spin-rev { animation: spinRev 60s linear infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes floatMed {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(8px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.44; }
+      50% { opacity: 0.98; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-slow, .float-med, .twinkle-a, .twinkle-b, .twinkle-c, .spin-slow, .spin-rev {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Base atmospheric sky + outer margin nebulae (central 56% x:350..1250 stays ultra-clean) -->
+  <rect width="1600" height="900" fill="url(#skyDark)"/>
+  <rect width="1600" height="900" fill="url(#nebulaLeft)"/>
+  <rect width="1600" height="900" fill="url(#nebulaRight)"/>
+  <rect width="1600" height="900" fill="url(#nebulaTopRight)"/>
+
+  <!-- LEFT MARGIN DECORATION (x: 0..320) -->
+  <g opacity="0.9">
+    <!-- Celestial astrolabe rings -->
+    <circle cx="46" cy="110" r="188" fill="none" stroke="url(#goldLine)" stroke-width="1.2" opacity="0.58"/>
+    <circle cx="46" cy="110" r="144" fill="none" stroke="#9D9BFF" stroke-width="1" stroke-dasharray="4 8" opacity="0.45" class="spin-slow"/>
+    <circle cx="46" cy="110" r="96" fill="none" stroke="url(#goldLine)" stroke-width="0.9" opacity="0.42"/>
+
+    <!-- Twin-star Gemini constellation (Castor Pink & Pollux Gold) -->
+    <polyline points="68,188 134,142 198,162 246,98" fill="none" stroke="url(#goldLine)" stroke-width="1.1" opacity="0.62"/>
+    <line x1="134" y1="142" x2="112" y2="256" stroke="#A78BFA" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.45"/>
+
+    <!-- Alpha Pink Star -->
+    <g transform="translate(134,142)">
+      <g class="twinkle-a">
+        <circle r="24" fill="url(#pinkGlow)"/>
+        <path d="M0,-14 Q2.4,-2.4 14,0 Q2.4,2.4 0,14 Q-2.4,2.4 -14,0 Q-2.4,-2.4 0,-14 Z" fill="#FF8AC7"/>
+      </g>
+    </g>
+
+    <!-- Beta Gold Star -->
+    <g transform="translate(246,98)">
+      <g class="twinkle-b">
+        <circle r="22" fill="url(#goldGlow)"/>
+        <path d="M0,-13 Q2.2,-2.2 13,0 Q2.2,2.2 0,13 Q-2.2,2.2 -13,0 Q-2.2,-2.2 0,-13 Z" fill="#FFE082"/>
+      </g>
+    </g>
+
+    <!-- Floating holographic 4-point Gemini star (left-mid) -->
+    <g transform="translate(106,436)">
+      <g class="float-slow">
+        <circle r="30" fill="url(#cyanGlow)" opacity="0.58"/>
+        <path d="M0,-24 Q4,-4 24,0 Q4,4 0,24 Q-4,4 -24,0 Q-4,-4 0,-24 Z" fill="url(#holoStar)" stroke="#FFE8A3" stroke-width="1.1" opacity="0.88"/>
+      </g>
+    </g>
+
+    <!-- Lower-left ribbon arc & micro stars -->
+    <path d="M-20,760 C60,690 160,720 250,820" fill="none" stroke="url(#goldLine)" stroke-width="1.2" opacity="0.46"/>
+    <path d="M-10,795 C80,735 170,765 245,860" fill="none" stroke="#C084FC" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.38"/>
+    <g transform="translate(168,754)">
+      <g class="float-med">
+        <circle r="16" fill="url(#cyanGlow)" opacity="0.42"/>
+        <path d="M0,-13 Q2.2,-2.2 13,0 Q2.2,2.2 0,13 Q-2.2,2.2 -13,0 Q-2.2,-2.2 0,-13 Z" fill="url(#holoStar)" opacity="0.78"/>
+      </g>
+    </g>
+
+    <!-- Delicate stardust dots on left margin -->
+    <circle cx="64" cy="310" r="2.2" fill="#9FA6FF" class="twinkle-c"/>
+    <circle cx="212" cy="278" r="1.8" fill="#F87BB4" class="twinkle-a"/>
+    <circle cx="48" cy="590" r="2" fill="#F7CA52" class="twinkle-b"/>
+    <circle cx="228" cy="542" r="1.8" fill="#76E6F9" class="twinkle-c"/>
+    <circle cx="88" cy="680" r="2.3" fill="#C892FF" class="twinkle-a"/>
+    <circle cx="268" cy="708" r="1.6" fill="#FFE082" class="twinkle-b"/>
+    <circle cx="142" cy="834" r="1.9" fill="#F87BB4" class="twinkle-c"/>
+  </g>
+
+  <!-- RIGHT MARGIN DECORATION (x: 1280..1600) -->
+  <g opacity="0.9">
+    <!-- Upper-right crescent moon & starlight orbit -->
+    <g transform="translate(1468,154)">
+      <g class="float-slow">
+        <path d="M10,-52 A56,56 0 1,1 -34,42 A44,44 0 1,0 10,-52 Z" fill="url(#goldLine)" opacity="0.72"/>
+        <ellipse cx="-6" cy="4" rx="78" ry="22" transform="rotate(-24 -6 4)" fill="none" stroke="url(#goldLine)" stroke-width="1.15" opacity="0.56"/>
+      </g>
+    </g>
+
+    <!-- Holographic 4-pointed star orbiting crescent -->
+    <g transform="translate(1394,186)">
+      <g class="twinkle-a">
+        <circle r="26" fill="url(#cyanGlow)" opacity="0.65"/>
+        <path d="M0,-19 Q3.2,-3.2 19,0 Q3.2,3.2 0,19 Q-3.2,3.2 -19,0 Q-3.2,-3.2 0,-19 Z" fill="url(#holoStar)" stroke="#FFE8A3" stroke-width="1" opacity="0.90"/>
+      </g>
+    </g>
+
+    <!-- Mid-right subtle twin sparkles -->
+    <g transform="translate(1504,424)">
+      <g class="float-med">
+        <circle r="20" fill="url(#pinkGlow)" opacity="0.55"/>
+        <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#FF8AC7" opacity="0.86"/>
+      </g>
+    </g>
+    <g transform="translate(1372,492)">
+      <g class="twinkle-b">
+        <circle r="17" fill="url(#goldGlow)" opacity="0.55"/>
+        <path d="M0,-10 Q1.8,-1.8 10,0 Q1.8,1.8 0,10 Q-1.8,1.8 -10,0 Q-1.8,-1.8 0,-10 Z" fill="#FFE082" opacity="0.84"/>
+      </g>
+    </g>
+
+    <!-- Lower-right Hachimi Cat-Ear Celestial Crest Emblem -->
+    <g transform="translate(1472,756)" opacity="0.78">
+      <circle r="92" fill="none" stroke="url(#goldLine)" stroke-width="1.1" stroke-dasharray="5 7" class="spin-rev"/>
+      <circle r="70" fill="none" stroke="#9D9BFF" stroke-width="0.9" opacity="0.45"/>
+      <ellipse cx="0" cy="4" rx="84" ry="20" transform="rotate(-18 0 4)" fill="none" stroke="url(#goldLine)" stroke-width="0.9" opacity="0.38"/>
+
+      <!-- Stylized translucent cat-ear silhouette crown + playful ahoge -->
+      <path d="M-2,-18 C-7,-32 4,-40 12,-35 C6,-33 2,-27 3,-18" fill="none" stroke="#9D9BFF" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+      <path d="M-46,8 C-52,-20 -46,-46 -34,-54 C-22,-48 -6,-32 0,-18 C6,-32 22,-48 34,-54 C46,-46 52,-20 46,8 C36,36 -36,36 -46,8 Z"
+            fill="url(#catCrestGrad)" stroke="url(#goldLine)" stroke-width="1.3"/>
+      <path d="M-38,-8 C-40,-24 -36,-38 -30,-44 C-22,-39 -12,-28 -8,-18 Z" fill="#F87BB4" opacity="0.30"/>
+      <path d="M38,-8 C40,-24 36,-38 30,-44 C22,-39 12,-28 8,-18 Z" fill="#F87BB4" opacity="0.30"/>
+      <!-- Twin heterochromia eye sparkles (Left Pink, Right Gold) -->
+      <circle cx="-16" cy="2" r="4.4" fill="#F87BB4" opacity="0.82" class="twinkle-a"/>
+      <circle cx="16" cy="2" r="4.4" fill="#F7CA52" opacity="0.86" class="twinkle-b"/>
+      <!-- Mini 4-point star gem pinned to right ear -->
+      <path d="M34,-46 Q36,-36 46,-34 Q36,-32 34,-22 Q32,-32 22,-34 Q32,-36 34,-46 Z" fill="url(#holoStar)" opacity="0.88"/>
+    </g>
+
+    <!-- Delicate stardust dots on right margin -->
+    <circle cx="1348" cy="112" r="1.8" fill="#FFE082" class="twinkle-c"/>
+    <circle cx="1548" cy="296" r="2.2" fill="#76E6F9" class="twinkle-a"/>
+    <circle cx="1420" cy="340" r="1.6" fill="#C892FF" class="twinkle-b"/>
+    <circle cx="1526" cy="576" r="2.1" fill="#F87BB4" class="twinkle-c"/>
+    <circle cx="1344" cy="662" r="1.8" fill="#9FA6FF" class="twinkle-a"/>
+    <circle cx="1360" cy="836" r="2" fill="#FFE082" class="twinkle-b"/>
+  </g>
+</svg>

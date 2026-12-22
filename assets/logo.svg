@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Gemini Starlight Logo">
+  <defs>
+    <linearGradient id="bgBadge" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#1E214B"/>
+      <stop offset="55%" stop-color="#12142D"/>
+      <stop offset="100%" stop-color="#221742"/>
+    </linearGradient>
+    <linearGradient id="earGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C90FF"/>
+      <stop offset="55%" stop-color="#9E7BFF"/>
+      <stop offset="100%" stop-color="#E879D4"/>
+    </linearGradient>
+    <linearGradient id="innerEarPink" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFD1E8"/>
+      <stop offset="100%" stop-color="#F45B9A"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE89E"/>
+      <stop offset="50%" stop-color="#F7C948"/>
+      <stop offset="100%" stop-color="#D99B26"/>
+    </linearGradient>
+    <linearGradient id="starMain" x1="10%" y1="10%" x2="90%" y2="90%">
+      <stop offset="0%" stop-color="#8AF0FF"/>
+      <stop offset="40%" stop-color="#8B9EFF"/>
+      <stop offset="75%" stop-color="#C987FF"/>
+      <stop offset="100%" stop-color="#FF88C8"/>
+    </linearGradient>
+    <linearGradient id="starHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A5F3FC" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#9FA6FF" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#C084FC" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#12142D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkEyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9AD0"/>
+      <stop offset="60%" stop-color="#F45B9A"/>
+      <stop offset="100%" stop-color="#F45B9A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldEyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="60%" stop-color="#F7C948"/>
+      <stop offset="100%" stop-color="#F7C948" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer padding ~10%: artwork fits cleanly inside 24..232 -->
+  <!-- Fluffy Cat Ears rising above celestial medallion -->
+  <g>
+    <!-- Left cat ear -->
+    <path d="M56 108 C50 74 56 44 68 34 C82 40 102 58 112 78 Z" fill="url(#earGrad)" stroke="#1A1838" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M65 96 C62 74 66 56 73 48 C83 54 95 68 102 82 Z" fill="url(#innerEarPink)" opacity="0.92"/>
+    <path d="M74 90 C78 82 86 78 94 82 C88 89 80 93 74 90 Z" fill="#FFFFFF" opacity="0.88"/>
+
+    <!-- Right cat ear -->
+    <path d="M200 108 C206 74 200 44 188 34 C174 40 154 58 144 78 Z" fill="url(#earGrad)" stroke="#1A1838" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M191 96 C194 74 190 56 183 48 C173 54 161 68 154 82 Z" fill="url(#innerEarPink)" opacity="0.92"/>
+    <path d="M182 90 C178 82 170 78 162 82 C168 89 176 93 182 90 Z" fill="#FFFFFF" opacity="0.88"/>
+  </g>
+
+  <!-- Main celestial medallion -->
+  <circle cx="128" cy="140" r="88" fill="url(#bgBadge)" stroke="url(#goldTrim)" stroke-width="4.5"/>
+  <circle cx="128" cy="140" r="80" fill="url(#centerGlow)"/>
+  <circle cx="128" cy="140" r="76" fill="none" stroke="#9FA6FF" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.55"/>
+
+  <!-- Playful ahoge curl at top -->
+  <path d="M126 52 C121 34 134 24 146 31 C138 33 132 41 133 52" fill="none" stroke="url(#earGrad)" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Golden tilted orbit arc -->
+  <ellipse cx="128" cy="142" rx="68" ry="22" transform="rotate(-22 128 142)" fill="none" stroke="url(#goldTrim)" stroke-width="2" opacity="0.78"/>
+
+  <!-- Central holographic 4-pointed Gemini star -->
+  <g transform="translate(128,140)">
+    <path d="M0,-54 Q6,-8 54,0 Q6,8 0,54 Q-6,8 -54,0 Q-6,-8 0,-54 Z" fill="url(#starMain)" stroke="url(#goldTrim)" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Faceted crystal planes -->
+    <path d="M0,-52 Q5,-7 52,0 L0,0 Z" fill="url(#starHighlight)" opacity="0.72"/>
+    <path d="M0,-52 L0,0 L-52,0 Q-5,-7 0,-52 Z" fill="#67E8F9" opacity="0.45"/>
+    <path d="M0,52 L0,0 L52,0 Q5,7 0,52 Z" fill="#F472B6" opacity="0.38"/>
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF" opacity="0.92"/>
+  </g>
+
+  <!-- Twin Heterochromia Starlight Accents (Left Rose-Pink, Right Starlight Gold) -->
+  <!-- Left Rose-Magenta Star Gem -->
+  <g transform="translate(76,162)">
+    <circle r="15" fill="url(#pinkEyeGlow)" opacity="0.7"/>
+    <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#FF73B9" stroke="#FFE4F2" stroke-width="1.2"/>
+  </g>
+
+  <!-- Right Starlight-Gold Star Gem -->
+  <g transform="translate(180,118)">
+    <circle r="15" fill="url(#goldEyeGlow)" opacity="0.75"/>
+    <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#FFD966" stroke="#FFF9DB" stroke-width="1.2"/>
+  </g>
+
+  <!-- Tiny sparkle dots -->
+  <circle cx="88" cy="100" r="2.5" fill="#76E6F9" opacity="0.9"/>
+  <circle cx="170" cy="176" r="2.2" fill="#E879F9" opacity="0.85"/>
+  <circle cx="114" cy="200" r="2" fill="#FFE89E" opacity="0.8"/>
+</svg>
