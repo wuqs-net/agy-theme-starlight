@@ -22,8 +22,8 @@ gemini-starlight/
 │   └── gemini-starlight-light.json     # App Light Mode preset
 ├── assets/
 │   ├── logo.svg                        # 1:1 cat-ear starlight crest logo
-│   ├── home-dark.webp                  # Dark Home wallpaper (1600×900)
-│   ├── home-light.webp                 # Light Home wallpaper (1600×900)
+│   ├── home-dark.webp                  # Dark Home wallpaper (2560×1440, 2K QHD)
+│   ├── home-light.webp                 # Light Home wallpaper (2560×1440, 2K QHD)
 │   ├── chat-dark.svg                   # 60 FPS CSS-animated Dark Chat SVG
 │   └── chat-light.svg                  # 60 FPS CSS-animated Light Chat SVG
 └── cli-themes/
