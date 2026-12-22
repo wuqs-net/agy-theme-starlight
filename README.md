@@ -37,19 +37,19 @@ gemini-starlight/
 
 #### Option A: One-line `agy` CLI install
 ```bash
-agy plugin install https://github.com/wuqs-net/gemini-starlight
+agy plugin install https://github.com/wuqs-net/agy-theme-starlight
 ```
 
 #### Option B: Clone directly into global plugins folder
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/wuqs-net/gemini-starlight.git "$HOME\.gemini\config\plugins\gemini-starlight"
+git clone https://github.com/wuqs-net/agy-theme-starlight.git "$HOME\.gemini\config\plugins\gemini-starlight"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/wuqs-net/gemini-starlight.git ~/.gemini/config/plugins/gemini-starlight
+git clone https://github.com/wuqs-net/agy-theme-starlight.git ~/.gemini/config/plugins/gemini-starlight
 ```
 
 #### Applying the Theme
@@ -62,8 +62,8 @@ git clone https://github.com/wuqs-net/gemini-starlight.git ~/.gemini/config/plug
 Import directly from GitHub inside `agy`:
 
 ```text
-/theme import https://github.com/wuqs-net/gemini-starlight/blob/main/cli-themes/gemini-starlight-dark.json
-/theme import https://github.com/wuqs-net/gemini-starlight/blob/main/cli-themes/gemini-starlight-light.json
+/theme import https://github.com/wuqs-net/agy-theme-starlight/blob/main/cli-themes/gemini-starlight-dark.json
+/theme import https://github.com/wuqs-net/agy-theme-starlight/blob/main/cli-themes/gemini-starlight-light.json
 ```
 
 Or copy `cli-themes/gemini-starlight-*.json` into `~/.gemini/antigravity-cli/themes/` and run `/theme`.
