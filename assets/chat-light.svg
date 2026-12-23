@@ -176,19 +176,19 @@
       </g>
     </g>
 
-    <!-- Lower-right Abstract Gemini Starlight Astrolabe & Twin-Diamond Prism -->
-    <g transform="translate(1472,756)" opacity="0.80">
-      <circle r="92" fill="none" stroke="url(#champagneGold)" stroke-width="1.1" stroke-dasharray="5 7" class="spin-rev"/>
-      <circle r="68" fill="none" stroke="#818CF8" stroke-width="0.9" opacity="0.42"/>
-      <ellipse cx="0" cy="0" rx="84" ry="24" transform="rotate(-22)" fill="none" stroke="url(#champagneGold)" stroke-width="1.05" opacity="0.54"/>
-      <ellipse cx="0" cy="0" rx="70" ry="18" transform="rotate(32)" fill="none" stroke="#818CF8" stroke-width="0.9" opacity="0.34"/>
+    <!-- Lower-right natural ambient constellation arc & 4-point Gemini starfield (no forced logo badge) -->
+    <path d="M1336,880 C1408,780 1506,742 1620,762" fill="none" stroke="url(#champagneGold)" stroke-width="1.15" opacity="0.46"/>
+    <path d="M1374,900 C1442,812 1528,778 1620,796" fill="none" stroke="#8B5CF6" stroke-width="0.9" stroke-dasharray="4 7" opacity="0.32"/>
+    <g transform="translate(1486,748)">
       <g class="float-slow">
-        <path d="M0,-42 Q6.5,-6.5 42,0 Q6.5,6.5 0,42 Q-6.5,6.5 -42,0 Q-6.5,-6.5 0,-42 Z" fill="url(#crystalStar)" opacity="0.72"/>
-        <path d="M0,-42 L0,42 M-42,0 L42,0" stroke="#FFFFFF" stroke-width="0.9" opacity="0.48"/>
-        <circle r="4" fill="#FFFFFF"/>
+        <path d="M0,-23 Q3.8,-3.8 23,0 Q3.8,3.8 0,23 Q-3.8,3.8 -23,0 Q-3.8,-3.8 0,-23 Z" fill="url(#crystalStar)" stroke="#C28D2E" stroke-width="0.95" opacity="0.68"/>
       </g>
-      <polygon points="-46,16 -41,21 -46,26 -51,21" fill="#DB2777" opacity="0.74" class="twinkle-a"/>
-      <polygon points="46,-26 51,-21 46,-16 41,-21" fill="#C28D2E" opacity="0.78" class="twinkle-b"/>
+    </g>
+    <g transform="translate(1414,814)">
+      <g class="twinkle-a">
+        <circle r="15" fill="url(#roseHalo)"/>
+        <path d="M0,-9.5 Q1.6,-1.6 9.5,0 Q1.6,1.6 0,9.5 Q-1.6,1.6 -9.5,0 Q-1.6,-1.6 0,-9.5 Z" fill="#EC4899" opacity="0.68"/>
+      </g>
     </g>
 
     <circle cx="1348" cy="112" r="1.8" fill="#C28D2E" opacity="0.48" class="twinkle-c"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="gBg" cx="38%" cy="30%" r="74%">
+    <radialGradient id="gBg" cx="38%" cy="32%" r="74%">
       <stop offset="0%" stop-color="#1E2248"/>
       <stop offset="56%" stop-color="#121530"/>
       <stop offset="100%" stop-color="#0B0D1C"/>
@@ -15,29 +15,37 @@
       <stop offset="48%" stop-color="#9D9BFF"/>
       <stop offset="100%" stop-color="#F87BB4"/>
     </linearGradient>
-    <radialGradient id="gGlow" cx="50%" cy="50%" r="44%">
+    <linearGradient id="gEar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9D9BFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F87BB4" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="gGlow" cx="50%" cy="54%" r="44%">
       <stop offset="0%" stop-color="#9D9BFF" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#0B0D1C" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <!-- Minimalist celestial medallion -->
-  <circle cx="128" cy="128" r="116" fill="url(#gBg)" stroke="url(#gGold)" stroke-width="3.2"/>
-  <circle cx="128" cy="128" r="102" fill="none" stroke="#9D9BFF" stroke-width="1.2" stroke-dasharray="3 7" opacity="0.52"/>
-  <circle cx="128" cy="128" r="96" fill="url(#gGlow)"/>
+  <!-- Abstract minimalist geometric cat-ear contour arcs seamlessly rising from the celestial ring -->
+  <path d="M46,104 L58,34 L106,60" fill="#151836" stroke="url(#gGold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M58,92 L65,52 L94,68" fill="none" stroke="url(#gEar)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.88"/>
+  <path d="M210,104 L198,34 L150,60" fill="#151836" stroke="url(#gGold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M198,92 L191,52 L162,68" fill="none" stroke="url(#gEar)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.88"/>
 
-  <!-- Abstract tilted golden orbital ring -->
-  <ellipse cx="128" cy="128" rx="84" ry="30" transform="rotate(-24 128 128)" fill="none" stroke="url(#gGold)" stroke-width="2.2" opacity="0.88"/>
-  <ellipse cx="128" cy="128" rx="72" ry="22" transform="rotate(34 128 128)" fill="none" stroke="#9D9BFF" stroke-width="1.2" opacity="0.46"/>
+  <!-- Main celestial medallion -->
+  <circle cx="128" cy="142" r="98" fill="url(#gBg)" stroke="url(#gGold)" stroke-width="3.2"/>
+  <circle cx="128" cy="142" r="85" fill="none" stroke="#9D9BFF" stroke-width="1.2" stroke-dasharray="3 7" opacity="0.50"/>
+  <circle cx="128" cy="142" r="80" fill="url(#gGlow)"/>
+
+  <!-- Tilted golden orbital ring -->
+  <ellipse cx="128" cy="142" rx="74" ry="26" transform="rotate(-22 128 142)" fill="none" stroke="url(#gGold)" stroke-width="2.1" opacity="0.86"/>
+  <ellipse cx="128" cy="142" rx="62" ry="18" transform="rotate(32 128 142)" fill="none" stroke="#9D9BFF" stroke-width="1.15" opacity="0.44"/>
 
   <!-- Pure geometric 4-point Gemini star prism -->
-  <path d="M128,44 Q138,118 212,128 Q138,138 128,212 Q118,138 44,128 Q118,118 128,44 Z" fill="url(#gStar)"/>
-  <!-- Crisp geometric facet lines -->
-  <path d="M128,44 L128,212 M44,128 L212,128" stroke="#FFFFFF" stroke-width="1.2" opacity="0.42"/>
-  <path d="M128,74 Q134,122 182,128 Q134,134 128,182 Q122,134 74,128 Q122,122 128,74 Z" fill="#FFFFFF" opacity="0.22"/>
-  <circle cx="128" cy="128" r="7" fill="#FFFFFF"/>
+  <path d="M128,70 Q136,134 200,142 Q136,150 128,214 Q120,150 56,142 Q120,134 128,70 Z" fill="url(#gStar)"/>
+  <path d="M128,70 L128,214 M56,142 L200,142" stroke="#FFFFFF" stroke-width="1.15" opacity="0.42"/>
+  <circle cx="128" cy="142" r="6" fill="#FFFFFF"/>
 
-  <!-- Two minimal heterochromia geometric diamond nodes (rose-pink & star-gold) -->
-  <polygon points="74,154 83,163 74,172 65,163" fill="#F87BB4"/>
-  <polygon points="182,84 191,93 182,102 173,93" fill="#F7CA52"/>
+  <!-- Subtle heterochromia diamond nodes -->
+  <polygon points="80,164 87.5,171.5 80,179 72.5,171.5" fill="#F87BB4"/>
+  <polygon points="176,104 183.5,111.5 176,119 168.5,111.5" fill="#F7CA52"/>
 </svg>
