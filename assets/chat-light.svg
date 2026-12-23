@@ -130,6 +130,14 @@
       </g>
     </g>
 
+    <!-- Subtle minimalist abstract cat-ear contour line (^-^) in calm left margin -->
+    <g transform="translate(152,612) rotate(-5)" opacity="0.54">
+      <g class="float-med" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-22,7 L-14.5,-6.5 L-6,1.8 Q0,0.2 6,1.8 L14.5,-6.5 L22,7" stroke="url(#champagneGold)" stroke-width="1.35"/>
+        <path d="M-16,3.5 L-13.5,-1.5 L-9.8,2.2 M9.8,2.2 L13.5,-1.5 L16,3.5" stroke="#818CF8" stroke-width="0.9" opacity="0.56"/>
+      </g>
+    </g>
+
     <!-- Lower-left filigree ribbon -->
     <path d="M-20,760 C60,690 160,720 250,820" fill="none" stroke="url(#champagneGold)" stroke-width="1.2" opacity="0.48"/>
     <path d="M-10,795 C80,735 170,765 245,860" fill="none" stroke="#8B5CF6" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.32"/>
@@ -173,6 +181,14 @@
       <g class="twinkle-b">
         <circle r="16" fill="url(#amberHalo)"/>
         <path d="M0,-9.5 Q1.6,-1.6 9.5,0 Q1.6,1.6 0,9.5 Q-1.6,1.6 -9.5,0 Q-1.6,-1.6 0,-9.5 Z" fill="#C28D2E" opacity="0.70"/>
+      </g>
+    </g>
+
+    <!-- Subtle minimalist abstract cat-ear contour line (^-^) in calm right margin -->
+    <g transform="translate(1446,628) rotate(5)" opacity="0.52">
+      <g class="float-slow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-24,7.5 L-16,-7 L-6.5,2 Q0,0.2 6.5,2 L16,-7 L24,7.5" stroke="url(#champagneGold)" stroke-width="1.35"/>
+        <path d="M-17.5,3.8 L-14.8,-1.8 L-10.5,2.4 M10.5,2.4 L14.8,-1.8 L17.5,3.8" stroke="#EC4899" stroke-width="0.9" opacity="0.48"/>
       </g>
     </g>
 

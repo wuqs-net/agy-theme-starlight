@@ -138,6 +138,14 @@
       </g>
     </g>
 
+    <!-- Subtle minimalist abstract cat-ear contour line (^-^) in calm left margin -->
+    <g transform="translate(152,612) rotate(-5)" opacity="0.52">
+      <g class="float-med" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-22,7 L-14.5,-6.5 L-6,1.8 Q0,0.2 6,1.8 L14.5,-6.5 L22,7" stroke="url(#goldLine)" stroke-width="1.35"/>
+        <path d="M-16,3.5 L-13.5,-1.5 L-9.8,2.2 M9.8,2.2 L13.5,-1.5 L16,3.5" stroke="#9D9BFF" stroke-width="0.9" opacity="0.62"/>
+      </g>
+    </g>
+
     <!-- Lower-left ribbon arc & micro stars -->
     <path d="M-20,760 C60,690 160,720 250,820" fill="none" stroke="url(#goldLine)" stroke-width="1.2" opacity="0.46"/>
     <path d="M-10,795 C80,735 170,765 245,860" fill="none" stroke="#C084FC" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.38"/>
@@ -187,6 +195,14 @@
       <g class="twinkle-b">
         <circle r="17" fill="url(#goldGlow)" opacity="0.55"/>
         <path d="M0,-10 Q1.8,-1.8 10,0 Q1.8,1.8 0,10 Q-1.8,1.8 -10,0 Q-1.8,-1.8 0,-10 Z" fill="#FFE082" opacity="0.84"/>
+      </g>
+    </g>
+
+    <!-- Subtle minimalist abstract cat-ear contour line (^-^) in calm right margin -->
+    <g transform="translate(1446,628) rotate(5)" opacity="0.48">
+      <g class="float-slow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-24,7.5 L-16,-7 L-6.5,2 Q0,0.2 6.5,2 L16,-7 L24,7.5" stroke="url(#goldLine)" stroke-width="1.35"/>
+        <path d="M-17.5,3.8 L-14.8,-1.8 L-10.5,2.4 M10.5,2.4 L14.8,-1.8 L17.5,3.8" stroke="#F87BB4" stroke-width="0.9" opacity="0.54"/>
       </g>
     </g>
 
