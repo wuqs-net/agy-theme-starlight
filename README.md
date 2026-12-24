@@ -26,9 +26,15 @@ gemini-starlight/
 │   ├── home-light.webp                 # Light Home wallpaper (2560×1440, 2K QHD)
 │   ├── chat-dark.svg                   # 60 FPS CSS-animated Dark Chat SVG
 │   └── chat-light.svg                  # 60 FPS CSS-animated Light Chat SVG
-└── cli-themes/
-    ├── gemini-starlight-dark.json      # Antigravity CLI Dark color scheme
-    └── gemini-starlight-light.json     # Antigravity CLI Light color scheme
+├── cli-themes/
+│   ├── gemini-starlight-dark.json      # Antigravity CLI Dark color scheme
+│   └── gemini-starlight-light.json     # Antigravity CLI Light color scheme
+└── extras/
+    └── wallpapers/                     # Bonus 5120×1440 (32:9) ultrawide desktop PNGs
+        ├── gemini-starlight-ultrawide-dark-5120x1440.png
+        ├── gemini-starlight-ultrawide-light-5120x1440.png
+        ├── gemini-starlight-ultrawide-dark-clean-5120x1440.png
+        └── gemini-starlight-ultrawide-light-clean-5120x1440.png
 ```
 
 ## Installation
@@ -67,6 +73,17 @@ Import directly from GitHub inside `agy`:
 ```
 
 Or copy `cli-themes/gemini-starlight-*.json` into `~/.gemini/antigravity-cli/themes/` and run `/theme`.
+
+## Extras · 5120×1440 Super-Ultrawide Wallpapers (32:9)
+
+Standalone lossless PNG desktop wallpapers crafted in the same **Gemini Starlight** palette for Dual-QHD (`5120×1440`) ultrawide monitors (left-wing Gemini constellation + right-wing focal composition stay visible even beside a centered `2560×1440` window, with bottom taskbar clearance):
+
+| Variant | Resolution | File |
+| --- | --- | --- |
+| Dark (with Hachimi) | `5120×1440` | [gemini-starlight-ultrawide-dark-5120x1440.png](extras/wallpapers/gemini-starlight-ultrawide-dark-5120x1440.png) |
+| Light (with Hachimi) | `5120×1440` | [gemini-starlight-ultrawide-light-5120x1440.png](extras/wallpapers/gemini-starlight-ultrawide-light-5120x1440.png) |
+| Dark (Clean / Character-Free) | `5120×1440` | [gemini-starlight-ultrawide-dark-clean-5120x1440.png](extras/wallpapers/gemini-starlight-ultrawide-dark-clean-5120x1440.png) |
+| Light (Clean / Character-Free) | `5120×1440` | [gemini-starlight-ultrawide-light-clean-5120x1440.png](extras/wallpapers/gemini-starlight-ultrawide-light-clean-5120x1440.png) |
 
 ## Attribution & Disclaimer
 
